@@ -1,0 +1,8 @@
+<lora:Shirabe_Tsukuyomi_Symphogear_Casual_XL:0.8>Shirabe Tsukuyomi, twintails, , black hair, long hair, crimson_eyes
+<lora:YukineChris:0.7>yukine chris, long hair, purple eyes, ahoge low twintails,
+<lora:TachibanaHibiki:0.8>tachibana hibiki (symphogear), short hair, 1girl, brown hair, hair ornament, hairclip
+<lora:Akatsuki_Kirika:0.9>akatsuki kirika, blonde hair, short hair, 1girl, green eyes, shiny hair, x hair ornament
+<lora:MariaSympho:0.8>mariaeve, 1girl, pink hair, long hair, solo, blue eyes, large breasts, hair ornament, very long hair
+<lora:Amou_Kanade:0.8>long hair, kanadecasual, 1girl, solo, red hair, red eyes, orange eyes, large breasts
+<lora:tsubasa_pony_v1:0.8>kazanari_tsubasa blue hair,  blue eyes,  one side up,  long hair, 
+<lora:Kohinata_Miku:0.8>kohinatamiku, 1girl, black hair, short hair, green eyes, bow 
